@@ -1,0 +1,16 @@
+// Rebuilt on 7 Dec 2026 from the live deployment after the local sources were deleted.
+// Bindings and the compatibility date are copied from Cloudflare (recovered-settings.json).
+// Secrets (ADMIN_KEY, IP_SALT, NOTIFY_WEBHOOK, VAPID_PRIVATE_JWK) stay set on the live
+// Worker; `wrangler deploy` keeps them, so they are not listed here.
+{
+  "name": "dentalmarketing-studio",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "public", "binding": "ASSETS", "not_found_handling": "404-page" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "dentalmarketing-studio", "database_id": "5637eb27-c0e0-494d-866a-97921c34c1e0" }
+  ],
+  "ai": { "binding": "AI" },
+  "vars": { "VAPID_PUBLIC": "BHfOt5gusoBD5Ixr25bTn6I-8L7-5TVvZpdcbM9cFwFK-fSMDLPA2efNDQFhMsrLu_7qTtgwO7F145PNVv2V0Qg" },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://dentalmarketing-studio.abdullah174gogo.workers.dev/sitemap.xml

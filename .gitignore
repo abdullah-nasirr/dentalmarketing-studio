@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+
+# recovery leftovers, kept locally only
+recovered-settings.json
+recovered-worker-bundle.js
